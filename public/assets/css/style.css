@@ -483,31 +483,6 @@ code {
   }
 }
 
-  /* Target sentuh minimal 44x44px */
-  .btn,
-  .qty-btn {
-    min-height: 44px;
-  }
-  .qty-btn {
-    min-width: 44px;
-  }
-
-  /* Grid produk 2 kolom rapi di layar HP */
-  .product-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
-  }
-
-  .app-shell { grid-template-columns: 1fr; }
-  .sidebar { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 10px; padding: 12px; }
-  .brand { margin-bottom: 0; }
-  .nav-list { flex-direction: row; flex-wrap: wrap; }
-  .sidebar-footer { border-top: 0; padding-top: 0; display: flex; gap: 8px; align-items: center; }
-  .main-content { padding: 14px; }
-  .pos-toolbar, .form-grid { grid-template-columns: 1fr; }
-  .field-span2 { grid-column: span 1; }
-
-
 @media print {
   body * { visibility: hidden; }
   #receiptModal, #receiptModal #receiptContent, #receiptModal #receiptContent * {
