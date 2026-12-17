@@ -104,8 +104,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
       </label>
       <button type="submit" class="btn btn-primary btn-block">Masuk</button>
     </form>
+    <p class="auth-sub" style="margin-top: 16px; margin-bottom: 0;">
+      Belum punya akun? <a href="register.php">Daftar sekarang</a>
+    </p>
   </div>
-
   <script>
     (() => {
       const input = document.getElementById('passwordInput');
