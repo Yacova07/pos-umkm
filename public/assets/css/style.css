@@ -390,3 +390,42 @@ code {
   .modal-backdrop, .no-print { display: none !important; }
   .modal-box { box-shadow: none; max-width: 80mm; padding: 0; margin: 0; }
 }
+
+.password-wrap {
+  position: relative;
+  width: 100%;
+}
+
+.field .password-wrap input {
+  width: 100%;
+  padding-right: 44px;
+}
+
+.toggle-password {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  transition: color 0.15s, background 0.15s;
+}
+
+.toggle-password:hover {
+  color: var(--primary);
+  background: #f1f5f9;
+}
+
+.toggle-password:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 1px;
+}
