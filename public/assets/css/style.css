@@ -371,6 +371,70 @@ code {
 }
 
 @media (max-width: 768px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+    padding-bottom: calc(68px + env(safe-area-inset-bottom));
+  }
+
+  .sidebar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 900;
+    flex-direction: row;
+    align-items: center;
+    padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+    background: #0f172a;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .brand,
+  .sidebar-footer {
+    display: none;
+  }
+
+  .nav-list {
+    flex-direction: row;
+    justify-content: space-around;
+    width: 100%;
+    gap: 2px;
+  }
+
+  .nav-link {
+    flex: 1;
+    text-align: center;
+    padding: 10px 4px;
+    font-size: 11px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* Cegah iOS Safari auto-zoom saat mengetuk input */
+  .field input,
+  .field select,
+  .pos-toolbar input,
+  .pos-toolbar select {
+    font-size: 16px;
+    min-height: 44px;
+  }
+
+  /* Target sentuh minimal 44x44px */
+  .btn,
+  .qty-btn {
+    min-height: 44px;
+  }
+  .qty-btn {
+    min-width: 44px;
+  }
+
+  /* Grid produk 2 kolom rapi di layar HP */
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  
   .app-shell { grid-template-columns: 1fr; }
   .sidebar { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 10px; padding: 12px; }
   .brand { margin-bottom: 0; }
