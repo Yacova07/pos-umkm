@@ -11,7 +11,7 @@ $flash = get_flash();
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title><?= e($pageTitle) ?> — POS UMKM</title>
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css=3">
   <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#0f766e">
 </head>
@@ -52,7 +52,16 @@ $flash = get_flash();
         <h1 class="page-heading"><?= e($pageTitle) ?></h1>
       </div>
       <div class="topbar-meta">
-        <span><?= e(date('d M Y')) ?></span>
+        <span class="topbar-date"><?= e(date('d M Y')) ?></span>
+        <?php if ($user): ?>
+          <div class="topbar-user">
+            <div class="topbar-user-text">
+              <strong><?= e($user['name']) ?></strong>
+              <small><?= e(strtoupper($user['role'])) ?></small>
+            </div>
+            <a class="btn btn-outline btn-sm" href="logout.php">Keluar</a>
+          </div>
+        <?php endif; ?>
       </div>
     </header>
 
