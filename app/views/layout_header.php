@@ -12,6 +12,8 @@ $flash = get_flash();
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title><?= e($pageTitle) ?> — POS UMKM</title>
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f766e">
 </head>
 <body>
 <div class="app-shell">

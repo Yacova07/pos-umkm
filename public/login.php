@@ -54,6 +54,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Login — POS UMKM</title>
   <link rel="stylesheet" href="assets/css/style.css?v=2">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f766e">
 </head>
 <body class="auth-body">
   <div class="auth-card">
